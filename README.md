@@ -25,6 +25,12 @@ Movie & Music Hub is a Java-based console application that combines movie rating
 - Remove songs from playlists
 - View playlists
 - Shuffle playlists
+========================================
+          MOVIE & MUSIC HUB
+========================================
+       Your Entertainment World!
+   Movies | Ratings | Music | Playlists
+========================================
 
 ## 🛠️ Technologies Used
 - Java
